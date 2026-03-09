@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lomwe Music</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="flag-header">
+        <div class="red"></div>
+        <div class="black"></div>
+        <div class="green"></div>
+        <span>Malawi Music 🎵</span>
+    </div>
+</header>
+
+<!-- Admin Login -->
+<div class="container" id="loginContainer">
+    <h2>Admin Login</h2>
+    <input type="password" id="adminPassword" placeholder="Enter Admin Password">
+    <button onclick="loginAdmin()">Login</button>
+    <p id="loginMsg" style="color:red; text-align:center;"></p>
+</div>
+
+<!-- Admin Upload Section -->
+<div class="container" id="uploadContainer" style="display:none;">
+    <h2>Upload Music (Admin Only)</h2>
+    <input type="text" id="musicName" placeholder="Song Name">
+    <input type="file" id="musicFile" accept=".mp3">
+    <input type="file" id="musicImage" accept="image/*">
+    <button onclick="uploadMusic()">Upload</button>
+</div>
+
+<!-- Music Library -->
+<div class="container">
+    <h2>Music Library</h2>
+    <div class="music-list" id="musicList"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
